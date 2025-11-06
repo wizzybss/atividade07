@@ -1,0 +1,51 @@
+Aula 07
+<h1><br>Willamy Borbosa</br></h1>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulação de Métodos Wrapper</title>
+</head>
+<body>
+  <h2>Simulação de Métodos Wrapper em JavaScript</h2>
+  <form id="formWrapper">
+    <label>Digite um número inteiro:
+      <input type="text" id="campoInteiro" required>
+    </label><br><br>
+
+    <label>Digite um número decimal:
+      <input type="text" id="campoDecimal" required>
+    </label><br><br>
+
+    <label>Digite uma palavra:
+      <input type="text" id="campoTexto" required>
+    </label><br><br>
+
+    <button type="submit">Executar</button>
+  </form>
+
+  <div id="resultado"></div>
+
+  <script>
+    document.getElementById("formWrapper").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      // Simulando Integer.parseInt()
+      let inteiro = parseInt(document.getElementById("campoInteiro").value);
+
+      // Simulando Double.parseDouble()
+      let decimal = parseFloat(document.getElementById("campoDecimal").value);
+
+      // Simulando String.toUpperCase()
+      let texto = document.getElementById("campoTexto").value.toUpperCase();
+
+      // Exibir os resultados
+      document.getElementById("resultado").innerHTML = `
+        <p><strong>Inteiro convertido:</strong> ${inteiro}</p>
+        <p><strong>Decimal convertido:</strong> ${decimal}</p>
+        <p><strong>Texto em maiúsculas:</strong> ${texto}</p>
+      `;
+    });
+  </script>
+</body>
+</html>
